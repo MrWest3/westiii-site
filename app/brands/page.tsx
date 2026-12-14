@@ -97,10 +97,6 @@ export default function BrandsPage() {
                 I&apos;m David West III. I make cinematic AI video myself and I
                 teach AI to people who are new to it.
               </p>
-              <p className="mt-4 max-w-xl leading-relaxed text-[var(--ink-secondary)]">
-                Business owners and creatives watch me to pick their first AI
-                tools.
-              </p>
               <a
                 href="#brand-form"
                 className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded bg-[var(--crimson)] px-6 py-3.5 text-sm font-semibold text-white transition-[background-color,transform] duration-200 hover:bg-[var(--crimson-light)] active:scale-[0.97]"
@@ -282,8 +278,7 @@ export default function BrandsPage() {
                 with room for lifestyle and art.
               </p>
               <p>
-                I pass on security, identity and VPN vendors. I use a product
-                myself before I agree to teach it.
+                I pass on security, identity and VPN vendors.
               </p>
             </div>
           </AnimateIn>

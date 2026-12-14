@@ -31,13 +31,13 @@ export default function Connect() {
         <div className="text-center md:text-left">
           <AnimateIn delay={0.08}>
             <h2 className="text-balance text-4xl font-black leading-tight tracking-tight text-white md:text-5xl">
-              Tell me what you want AI to do.
+              Not sure which one fits? Start with 15 minutes.
             </h2>
           </AnimateIn>
           <AnimateIn delay={0.14}>
             <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-white/65 md:mx-0 md:text-lg">
               A free call. You tell me what you&apos;re working on, and I tell
-              you whether a class or the assessment makes more sense.
+              you whether coaching or a build makes more sense.
             </p>
           </AnimateIn>
           <AnimateIn delay={0.2}>
@@ -58,6 +58,18 @@ export default function Connect() {
                 Get the $999 Assessment
               </Link>
             </div>
+            <p className="mt-5 text-sm text-white/50">
+              Or DM{" "}
+              <a
+                href="https://www.instagram.com/__dw3/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center text-white/70 underline decoration-[var(--crimson)] decoration-2 underline-offset-4 hover:text-[var(--gold)]"
+              >
+                @__dw3
+              </a>{" "}
+              on Instagram, or email StudioWest3@proton.me.
+            </p>
           </AnimateIn>
         </div>
       </div>

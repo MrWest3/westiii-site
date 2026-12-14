@@ -1,4 +1,5 @@
 import IdentityHero from "./components/IdentityHero";
+import Doors from "./components/Doors";
 import BrandsStrip from "./components/BrandsStrip";
 import About from "./components/About";
 import type { Metadata } from "next";
@@ -40,8 +41,9 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aiAssessmentSchema) }}
       />
       <IdentityHero />
-      <BrandsStrip />
+      <Doors />
       <About />
+      <BrandsStrip />
       <Connect />
     </main>
   );

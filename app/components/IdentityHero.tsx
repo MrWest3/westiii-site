@@ -43,8 +43,9 @@ export default function IdentityHero() {
             {...rise(0.4)}
             className="mt-6 max-w-lg text-lg leading-relaxed text-white/70"
           >
-            I teach AI on camera and in live classes. By day I work in
-            cybersecurity, on AI agent security specifically.
+            I teach people how to use AI, and I build AI that does real work
+            inside businesses. By day I work in cybersecurity, on AI agent
+            security specifically.
           </motion.p>
           <motion.div
             data-reveal
@@ -55,7 +56,7 @@ export default function IdentityHero() {
               href="/builds"
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded bg-[var(--crimson)] px-6 py-3.5 text-sm font-semibold text-white transition-[background-color,transform] duration-200 hover:bg-[var(--crimson-light)] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--gold)]"
             >
-              Watch the work <span aria-hidden="true">→</span>
+              See my work <span aria-hidden="true">→</span>
             </Link>
             <div className="flex flex-wrap gap-x-6">
               <Link

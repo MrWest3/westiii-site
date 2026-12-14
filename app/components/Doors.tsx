@@ -69,7 +69,7 @@ export default function Doors() {
                   <p className="text-sm leading-relaxed text-[var(--muted)]">{door.stop}</p>
                   <Link
                     href={door.cta.href}
-                    className="mt-auto inline-flex items-center gap-1 pt-3 text-sm font-bold text-[var(--crimson)] transition-colors hover:text-[var(--crimson-light)]"
+                    className="mt-auto inline-flex min-h-12 items-center gap-1 pt-3 text-sm font-bold text-[var(--crimson)] transition-colors hover:text-[var(--crimson-light)]"
                   >
                     {door.cta.label} <span aria-hidden="true">→</span>
                   </Link>
