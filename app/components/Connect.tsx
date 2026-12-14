@@ -55,7 +55,7 @@ export default function Connect() {
                 href="/book"
                 className="inline-flex min-h-12 items-center justify-center rounded border border-white/25 px-7 py-3.5 text-sm font-semibold text-white transition-[color,border-color,transform] duration-200 active:scale-[0.97] hover:border-[var(--gold)] hover:text-[var(--gold)]"
               >
-                Get the $999 Assessment
+                Get the AI Assessment
               </Link>
             </div>
             <p className="mt-5 text-sm text-white/50">

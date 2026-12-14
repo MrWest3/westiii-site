@@ -298,7 +298,7 @@ export default function LearnPage() {
                     Safe from day one
                   </p>
                   <h3 className="text-2xl font-black leading-tight text-[var(--ink)]">
-                    By day I work in cybersecurity, on AI agent security specifically.
+                    I&apos;ve worked in cybersecurity and IT for over 8 years.
                   </h3>
                   <p className="leading-relaxed text-[var(--ink-secondary)]">
                     Every rollout comes with a one-page policy: what the AI can touch, and what it never touches.
