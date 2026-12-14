@@ -22,14 +22,6 @@ export default function Proof() {
           <div className="flex gap-8">
             <AnimateIn delay={0.15} direction="right">
               <div className="min-w-52 border-l-2 border-[var(--crimson)] pl-5">
-                <p className="text-4xl font-black text-[var(--ink)]">6M+</p>
-                <p className="mt-1 max-w-44 text-xs font-medium uppercase tracking-wide text-[var(--muted)]">
-                  Content views in 6 months
-                </p>
-              </div>
-            </AnimateIn>
-            <AnimateIn delay={0.15} direction="right">
-              <div className="min-w-52 border-l-2 border-[var(--crimson)] pl-5">
                 <p className="text-4xl font-black text-[var(--ink)]">5</p>
                 <p className="mt-1 max-w-44 text-xs font-medium uppercase tracking-wide text-[var(--muted)]">
                   AI systems shipped and written up

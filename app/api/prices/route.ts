@@ -13,7 +13,6 @@ const PRICES = {
   learn: {
     lab: "From $1,500 · $2,500 with your CRM connected",
     rollout: "From $7,500",
-    gpt: "$1,500",
   },
   brands: {
     demo: "From $750",

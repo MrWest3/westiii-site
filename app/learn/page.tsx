@@ -31,8 +31,7 @@ const quotes = [
 
 const proof = [
   { value: "100+", label: "business owners in my last live class" },
-  { value: "430+", label: "people in my AI community" },
-  { value: "6M+", label: "views on my AI content" },
+  { value: "432 members", label: "Make AI Easy" },
 ];
 
 type Card = {
@@ -187,7 +186,7 @@ export default function LearnPage() {
               <AnimateIn delay={0.08}>
                 <h1 className="text-balance text-5xl font-black leading-[0.95] tracking-tight text-[var(--ink)] sm:text-6xl">
                   I teach AI to people who say they&apos;re{" "}
-                  <span className="text-[var(--crimson)]">not computer people.</span>
+                  not computer people.
                 </h1>
               </AnimateIn>
               <AnimateIn delay={0.14}>
@@ -229,7 +228,7 @@ export default function LearnPage() {
         </section>
 
         {/* proof */}
-        <section className="bg-[var(--ink)] px-6 py-16 text-white md:py-20">
+        <section data-tone="ink" className="bg-[var(--ink)] px-6 py-16 text-white md:py-20">
           <div className="mx-auto max-w-6xl">
             <AnimateIn>
               <p className="mb-4 text-xs font-semibold uppercase tracking-widest text-[var(--gold)]">In their words</p>
@@ -244,7 +243,7 @@ export default function LearnPage() {
                 </AnimateIn>
               ))}
             </div>
-            <div className="mt-14 grid grid-cols-3 gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10">
+            <div className="mt-14 grid gap-px sm:grid-cols-2 overflow-hidden rounded-2xl border border-white/10 bg-white/10">
               {proof.map((item) => (
                 <div key={item.label} className="bg-[var(--ink)] p-5 sm:p-6">
                   <p className="text-3xl font-black tabular-nums text-white md:text-4xl">{item.value}</p>
@@ -274,7 +273,7 @@ export default function LearnPage() {
                   className="rounded-full border border-[var(--border)] bg-white px-4 py-2 text-sm font-semibold text-[var(--ink)]"
                 >
                   {who === "Real estate brokerages" ? (
-                    <Link href="/real-estate" className="hover:text-[var(--crimson)]">
+                    <Link href="/real-estate" className="inline-flex min-h-12 items-center hover:text-[var(--crimson)]">
                       {who}
                     </Link>
                   ) : (
@@ -292,30 +291,14 @@ export default function LearnPage() {
               ))}
             </div>
 
-            <div className="mt-5 grid gap-5 lg:grid-cols-2">
-              <AnimateIn>
-                <article className="flex h-full flex-col gap-3 rounded-2xl border border-[var(--crimson)] bg-white p-6 sm:p-8">
-                  <p className="text-xs font-semibold uppercase tracking-widest text-[var(--crimson)]">
-                    Until December 11
-                  </p>
-                  <h3 className="text-2xl font-black leading-tight text-[var(--ink)]">
-                    Your Custom GPTs stop working December 11.
-                  </h3>
-                  <p className="leading-relaxed text-[var(--ink-secondary)]">
-                    I&apos;ll move three of them to Claude or ChatGPT&apos;s new plugins before the cutoff.
-                  </p>
-                  <div className="mt-auto flex flex-col pt-2">
-                    <Price id="gpt" />
-                  </div>
-                </article>
-              </AnimateIn>
+            <div className="mt-5">
               <AnimateIn delay={0.06}>
                 <article className="flex h-full flex-col gap-3 rounded-2xl bg-[var(--surface)] p-6 sm:p-8">
                   <p className="text-xs font-semibold uppercase tracking-widest text-[var(--crimson)]">
                     Safe from day one
                   </p>
                   <h3 className="text-2xl font-black leading-tight text-[var(--ink)]">
-                    I work in cybersecurity, on AI agent security specifically.
+                    By day I work in cybersecurity, on AI agent security specifically.
                   </h3>
                   <p className="leading-relaxed text-[var(--ink-secondary)]">
                     Every rollout comes with a one-page policy: what the AI can touch, and what it never touches.
@@ -393,7 +376,7 @@ export default function LearnPage() {
                   href={freeCallUrl("learn-form")}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-bold text-[var(--crimson)] hover:text-[var(--crimson-light)]"
+                  className="inline-flex min-h-12 items-center font-bold text-[var(--crimson)] hover:text-[var(--crimson-light)]"
                 >
                   Rather talk first? Book a free 15-minute call <span aria-hidden="true">→</span>
                 </a>
@@ -401,7 +384,7 @@ export default function LearnPage() {
                   Or email{" "}
                   <a
                     href="mailto:StudioWest3@proton.me?subject=Learning%20AI"
-                    className="font-semibold text-[var(--ink)] underline decoration-[var(--crimson)] decoration-2 underline-offset-4"
+                    className="inline-flex min-h-12 items-center font-semibold text-[var(--crimson)] underline underline-offset-4"
                   >
                     StudioWest3@proton.me
                   </a>

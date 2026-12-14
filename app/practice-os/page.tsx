@@ -106,8 +106,7 @@ const packages = [
 
 const proof = [
   { value: "8+", label: "years across cybersecurity, systems, and solutions engineering" },
-  { value: "6M+", label: "content views in 6 months across AI, creative, and systems work" },
-  { value: "435", label: "AI community members learning tools, workflows, and implementation" },
+  { value: "432 members", label: "Make AI Easy" },
   { value: "14", label: "days to install the core operating workflow" },
 ];
 

@@ -35,8 +35,7 @@ const talks = [
 
 const proof = [
   { value: "8+", label: "years across cybersecurity, systems, and solutions engineering" },
-  { value: "6M+", label: "content views in 6 months across AI, creative, and systems work" },
-  { value: "435", label: "members in the West HQ AI community" },
+  { value: "432 members", label: "Make AI Easy" },
   { value: "ATL", label: "based in Atlanta, available to travel" },
 ];
 
@@ -50,8 +49,8 @@ const appearances = [
     detail: "Room of builders shipping their first working AI agent in one session. Atlanta, June 2026.",
   },
   {
-    title: "West HQ Live Q&A",
-    detail: "Weekly live AI teaching and Q&A inside a 435-member community. Every Wednesday.",
+    title: "Make AI Easy live Q&A",
+    detail: "Live AI teaching and Q&A in Make AI Easy, with 432 members.",
   },
 ];
 
@@ -93,7 +92,7 @@ export default function SpeakingPage() {
         <section className="mb-20 border-l-2 border-[var(--crimson)] pl-8">
           <p className="max-w-3xl text-2xl font-black leading-snug text-[var(--ink)] md:text-3xl">
             Most AI talks are demos of someone else&apos;s product. These sessions come from a
-            builder running multi-agent systems, an AI agency, and a 435-member community.
+            builder running multi-agent systems, an AI agency, and Make AI Easy, a community with 432 members.
             The audience leaves with moves they can make Monday morning.
           </p>
         </section>

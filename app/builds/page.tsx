@@ -152,8 +152,7 @@ const builds = [
 ];
 
 const reach = [
-  { label: "Content reach (last 6 months)", value: "6M+", detail: "across IG, YouTube, X, LinkedIn, TikTok" },
-  { label: "Skool community", value: "435", detail: "West HQ: AI Everything" },
+  { label: "Make AI Easy", value: "432 members", detail: "Checked December 14, 2026" },
 ];
 
 const handles = [

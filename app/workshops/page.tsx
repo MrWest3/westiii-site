@@ -33,12 +33,8 @@ const formats = [
 
 const proof = [
   {
-    value: "425+",
-    label: "members in my AI community learning tools, workflows, and implementation",
-  },
-  {
-    value: "6M+",
-    label: "content views across AI, creative, and systems work",
+    value: "432 members",
+    label: "Make AI Easy",
   },
   {
     value: "In the room",

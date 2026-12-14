@@ -85,7 +85,7 @@ const myTeam = [
   {
     name: "The Producer",
     role: "Content",
-    body: "Transcribes raw clips, drafts the hooks, renders finished captioned reels. I approve every hook myself. It is the pipeline behind 6M+ views in six months.",
+    body: "Transcribes raw clips, drafts the hooks, renders finished captioned reels. I approve every hook myself. I use this pipeline for my own videos.",
   },
   {
     name: "The Chief of Staff",
