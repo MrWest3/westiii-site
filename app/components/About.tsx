@@ -12,25 +12,26 @@ export default function About() {
             I&apos;m David West III.
           </h2>
           <div className="mt-6 max-w-xl space-y-5 text-lg leading-relaxed text-[var(--ink-secondary)]">
-            <p>I&apos;m 29 and I live in Atlanta.</p>
             <p>
-              I make AI easy for regular people and business owners, on camera
-              and in live classes. Most people I know still think AI is for
-              computer people. My last class was 100+ business owners, most of
-              them over 40 and brand new to it.
+              I have a degree in computer information systems from Georgia State
+              University, and I&apos;ve worked in cybersecurity and IT for over
+              8 years.
             </p>
             <p>
-              By day I work in cybersecurity, on AI agent security specifically.
+              I&apos;m passionate about innovation, technology, the future and
+              people, and what all of it means for us.
+            </p>
+            <p>
+              Today I focus on cybersecurity and AI agent security. On my own
+              time I build AI agent fleets for businesses, and I teach people
+              how to use AI on camera and in live classes. My last class was
+              100+ business owners, most of them over 40 and brand new to it.
             </p>
           </div>
         </AnimateIn>
         <AnimateIn delay={0.08} className="lg:self-end">
           <div className="border-l-2 border-[var(--crimson)] pl-6">
             <p className="max-w-md text-balance text-3xl font-black leading-tight tracking-tight">
-              2027 is the year I make a name. If there&apos;s a 1% chance,
-              I&apos;m a try for the 1%.
-            </p>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-[var(--ink-secondary)]">
               If you can affect 10, you can affect 10,000.
             </p>
           </div>

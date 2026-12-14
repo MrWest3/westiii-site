@@ -17,8 +17,8 @@ const doors = [
   {
     eyebrow: "Services",
     title: "Have it built for you.",
-    body: "I find the hours your week is losing, then build AI that does that work. If the $999 assessment doesn't find you 5+ hours a week, you don't pay.",
-    stop: "The $999 buys the full plan: every leak, what fixes it, and what it's worth in your own numbers.",
+    body: "I build AI agent fleets for your team. Think personal robot assistants, set up for your company and your industry, handling the work your people repeat every week.",
+    stop: "It starts with an AI Assessment, where we work out what to build first.",
     image: "/robot/workbench.webp",
     loop: "/robot/loop-workbench.mp4",
     imageAlt: "The West Robot building a small helper robot on a workbench",

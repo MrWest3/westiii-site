@@ -43,9 +43,9 @@ export default function IdentityHero() {
             {...rise(0.4)}
             className="mt-6 max-w-lg text-lg leading-relaxed text-white/70"
           >
-            I teach people how to use AI, and I build AI that does real work
-            inside businesses. By day I work in cybersecurity, on AI agent
-            security specifically.
+            I&apos;ve worked in cybersecurity and IT for over 8 years. For the
+            last few, my focus has been AI and AI agents. I teach people how to
+            use them and stay ahead of what&apos;s coming.
           </motion.p>
           <motion.div
             data-reveal
