@@ -15,18 +15,18 @@ const geist = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL("https://westiii.com"),
   title: {
-    default: "David West III | AI Coach and Consultant in Atlanta",
+    default: "David West III | I make AI easy.",
     template: "%s | David West III",
   },
   description:
-    "I make AI easy. One-on-one AI coaching, and AI built for your business, starting with a $999 assessment that finds you 5+ hours a week or you don't pay.",
+    "I'm David West III in Atlanta. I make cinematic AI video and teach AI to regular people and business owners, on camera and in live classes.",
   // No canonical here on purpose. Metadata merges shallowly, so a root
   // canonical of "/" told search engines every page without its own was a
   // copy of the homepage. Each page sets its own.
   openGraph: {
-    title: "David West III | AI Coach and Consultant in Atlanta",
+    title: "David West III | I make AI easy.",
     description:
-      "I make AI easy. One-on-one AI coaching, and AI built for your business, starting with a $999 assessment that finds you 5+ hours a week or you don't pay.",
+      "I'm David West III in Atlanta. I make cinematic AI video and teach AI to regular people and business owners, on camera and in live classes.",
     url: "https://westiii.com",
     siteName: "David West III",
     type: "website",
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "David West III | AI Coach and Consultant in Atlanta",
+    title: "David West III | I make AI easy.",
     description:
-      "I make AI easy. One-on-one AI coaching, and AI built for your business, starting with a $999 assessment that finds you 5+ hours a week or you don't pay.",
+      "I'm David West III in Atlanta. I make cinematic AI video and teach AI to regular people and business owners, on camera and in live classes.",
     creator: "@___DW3",
     images: ["/og/home.jpg"],
   },
@@ -94,13 +94,17 @@ export default function RootLayout({
       <body className="min-h-full">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessSchema),
+          }}
         />
         <Nav />
-        {children}
+        <div id="main-content" tabIndex={-1}>
+          {children}
+        </div>
         <Footer />
         <TrackClicks />
-        <Analytics />
+        {process.env.VERCEL === "1" && <Analytics />}
       </body>
     </html>
   );

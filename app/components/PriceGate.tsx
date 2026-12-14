@@ -96,7 +96,7 @@ export function Price({ id }: { id: string }) {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="self-start text-sm font-bold text-[var(--crimson)] underline decoration-2 underline-offset-4 transition-colors hover:text-[var(--crimson-light)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--crimson)]"
+        className="inline-flex min-h-12 items-center gap-1 self-start text-sm font-bold text-[var(--crimson)] underline decoration-2 underline-offset-4 transition-colors hover:text-[var(--crimson-light)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--crimson)]"
       >
         See the price <span aria-hidden="true">→</span>
       </button>
@@ -129,7 +129,6 @@ export function Price({ id }: { id: string }) {
           type="email"
           required
           autoComplete="email"
-          autoFocus
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@company.com"
@@ -154,7 +153,7 @@ export function Price({ id }: { id: string }) {
                   setEmail(problem.suggestion ?? "");
                   setStatus("idle");
                 }}
-                className="font-semibold underline underline-offset-2"
+                className="inline-flex min-h-12 items-center font-semibold underline underline-offset-2"
               >
                 {problem.suggestion}
               </button>

@@ -80,3 +80,15 @@ body {
     animation: none;
   }
 }
+
+/* Shared keyboard and touch behavior for the Phase 1 surfaces. */
+[data-tone="ink"] { --focus-color: var(--gold); }
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--focus-color, var(--crimson));
+  outline-offset: 3px;
+}
+:where(a, button, summary) { touch-action: manipulation; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-reveal] { transform: none !important; }
+}

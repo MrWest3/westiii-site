@@ -1,111 +1,96 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 
-import { freeCallUrl, socials } from "../lib/links";
-import LoopClip from "./LoopClip";
-
-const rise = (delay: number) => ({
-  initial: { y: 16 },
-  animate: { y: 0 },
-  transition: { duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] as const },
-});
-
 export default function IdentityHero() {
+  const reduceMotion = useReducedMotion();
+  const rise = (delay: number) => ({
+    initial: { transform: "translateY(16px)" },
+    animate: { transform: "translateY(0px)" },
+    transition: {
+      duration: reduceMotion ? 0 : 0.6,
+      delay: reduceMotion ? 0 : delay,
+      ease: [0.22, 1, 0.36, 1] as const,
+    },
+  });
+
   return (
-    <section className="relative flex flex-col overflow-hidden bg-[var(--ink)] md:min-h-svh md:justify-center">
-      <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-8 pt-28 md:pb-20">
-        <motion.p
-          {...rise(0.1)}
-          className="mb-6 text-sm font-semibold uppercase tracking-widest text-[var(--gold)]"
-        >
-          David West III. Atlanta&apos;s local AI expert.
-        </motion.p>
-
-        <motion.h1
-          initial={{ y: 24 }}
-          animate={{ y: 0 }}
-          transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-          className="max-w-3xl text-6xl font-black leading-[0.92] tracking-tight text-white sm:text-7xl lg:text-8xl"
-        >
-          I make AI <span className="text-[var(--gold)]">easy.</span>
-        </motion.h1>
-
-        <motion.p
-          {...rise(0.4)}
-          className="mt-7 max-w-xl text-base leading-relaxed text-white/75 md:text-lg"
-        >
-          I teach people how to use AI, and I build AI that does real work inside businesses.
-          By day I work in cybersecurity, on AI agent security.
-        </motion.p>
-
-        <motion.div {...rise(0.5)} className="mt-9 flex flex-col gap-3 sm:flex-row sm:gap-4">
-          <a
-            href={freeCallUrl("home-hero")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded bg-[var(--crimson)] px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[var(--crimson-light)]"
+    <section
+      data-tone="ink"
+      className="relative overflow-hidden bg-[var(--ink)]"
+    >
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_65%_80%_at_20%_30%,rgba(139,26,26,0.32)_0%,transparent_65%)]" />
+      <div className="relative mx-auto grid max-w-6xl px-6 pt-28 lg:min-h-[720px] lg:grid-cols-[1.15fr_1fr] lg:items-center lg:pt-16">
+        <div className="relative z-10 lg:py-24">
+          <motion.p
+            data-reveal
+            {...rise(0.1)}
+            className="mb-5 text-xs font-semibold uppercase tracking-widest text-[var(--gold)]"
           >
-            Book a free call
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path
-                d="M3 8h10M9 4l4 4-4 4"
-                stroke="currentColor"
-                strokeWidth="1.5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </a>
-          <Link
-            href="/book"
-            className="inline-flex min-h-12 items-center justify-center gap-2 rounded border border-white/25 px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:border-[var(--gold)] hover:text-[var(--gold)]"
+            David West III · Atlanta
+          </motion.p>
+          <motion.h1
+            data-reveal
+            {...rise(0.2)}
+            className="max-w-2xl text-balance text-6xl font-black leading-[0.92] tracking-tight text-white sm:text-7xl lg:text-8xl"
           >
-            Get the $999 Assessment
-          </Link>
-        </motion.div>
-
-        <motion.ul
-          {...rise(0.6)}
-          aria-label="Find me online"
-          className="mt-8 flex max-w-xl flex-wrap gap-2"
-        >
-          {socials.map((social) => (
-            <li key={social.label}>
-              <a
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex min-h-10 items-center gap-2 rounded-full border border-white/15 bg-black/30 px-3.5 py-1.5 text-sm text-white backdrop-blur-sm transition-colors hover:border-[var(--gold)]"
+            I make AI <span className="text-[var(--gold)]">easy.</span>
+          </motion.h1>
+          <motion.p
+            data-reveal
+            {...rise(0.4)}
+            className="mt-6 max-w-lg text-lg leading-relaxed text-white/70"
+          >
+            I teach AI on camera and in live classes. By day I work in
+            cybersecurity, on AI agent security specifically.
+          </motion.p>
+          <motion.div
+            data-reveal
+            {...rise(0.5)}
+            className="mt-7 flex flex-col gap-2 sm:items-start"
+          >
+            <Link
+              href="/builds"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded bg-[var(--crimson)] px-6 py-3.5 text-sm font-semibold text-white transition-[background-color,transform] duration-200 hover:bg-[var(--crimson-light)] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--gold)]"
+            >
+              Watch the work <span aria-hidden="true">→</span>
+            </Link>
+            <div className="flex flex-wrap gap-x-6">
+              <Link
+                href="/brands"
+                className="inline-flex min-h-12 items-center gap-2 text-sm font-bold text-white transition-colors duration-200 hover:text-[var(--gold)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--gold)]"
               >
-                <span className="font-semibold">{social.label}</span>
-                <span className="text-white/50 transition-colors group-hover:text-[var(--gold)]">
-                  {social.handle}
-                </span>
-              </a>
-            </li>
-          ))}
-        </motion.ul>
-      </div>
-
-      <div className="relative aspect-[16/10] w-full md:absolute md:inset-y-0 md:right-0 md:aspect-auto md:w-[58%] xl:w-[62%]">
-        <Image
-          src="/robot/hero-wave.webp"
-          alt="The West Robot, a small crowned robot, waving from an Atlanta rooftop at sunset"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[60%_50%]"
-        />
-        <LoopClip
-          src="/robot/loop-hero-wave.mp4"
-          poster="/robot/hero-wave.webp"
-          label="The West Robot waving from an Atlanta rooftop"
-          className="absolute inset-0 h-full w-full object-cover object-[60%_50%]"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-[var(--ink)] via-transparent to-transparent md:bg-gradient-to-r md:from-[var(--ink)] md:via-[rgba(10,10,10,0.25)] md:via-25% md:to-transparent md:to-55%" />
+                For brands <span aria-hidden="true">→</span>
+              </Link>
+              <Link
+                href="/book"
+                className="inline-flex min-h-12 items-center gap-2 text-sm font-bold text-white transition-colors duration-200 hover:text-[var(--gold)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--gold)]"
+              >
+                Work with me <span aria-hidden="true">→</span>
+              </Link>
+            </div>
+          </motion.div>
+        </div>
+        <div className="relative mx-auto mt-2 h-[260px] w-full max-w-md sm:h-[380px] lg:mt-0 lg:h-full lg:max-w-none">
+          <Image
+            src="/hero/david.webp"
+            alt="David West III in a white T-shirt"
+            fill
+            preload
+            sizes="(min-width: 1024px) 520px, (min-width: 640px) 448px, 327px"
+            className="object-contain object-bottom"
+          />
+          <Image
+            src="/robot/thumbs-up.webp"
+            alt="The West Robot giving a thumbs up"
+            width={660}
+            height={1030}
+            sizes="(min-width: 1024px) 112px, 72px"
+            className="absolute bottom-0 left-0 h-auto w-[72px] lg:-left-6 lg:w-28"
+          />
+        </div>
       </div>
     </section>
   );

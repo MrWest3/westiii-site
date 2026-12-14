@@ -5,7 +5,11 @@ import { freeCallUrl } from "../lib/links";
 
 export default function Connect() {
   return (
-    <section id="connect" className="relative overflow-hidden bg-[var(--ink)] px-6 py-20 md:py-28">
+    <section
+      data-tone="ink"
+      id="connect"
+      className="relative overflow-hidden bg-[var(--ink)] px-6 py-20 md:py-28"
+    >
       <div
         className="pointer-events-none absolute inset-0"
         style={{
@@ -26,14 +30,14 @@ export default function Connect() {
         </AnimateIn>
         <div className="text-center md:text-left">
           <AnimateIn delay={0.08}>
-            <h2 className="text-4xl font-black leading-tight tracking-tight text-white md:text-5xl">
-              Not sure which one fits? Start with 15 minutes.
+            <h2 className="text-balance text-4xl font-black leading-tight tracking-tight text-white md:text-5xl">
+              Tell me what you want AI to do.
             </h2>
           </AnimateIn>
           <AnimateIn delay={0.14}>
             <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-white/65 md:mx-0 md:text-lg">
-              A free call. You tell me what you&apos;re working on, and I tell you whether
-              coaching or a build makes more sense.
+              A free call. You tell me what you&apos;re working on, and I tell
+              you whether a class or the assessment makes more sense.
             </p>
           </AnimateIn>
           <AnimateIn delay={0.2}>
@@ -42,30 +46,18 @@ export default function Connect() {
                 href={freeCallUrl("home-closing")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded bg-[var(--crimson)] px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[var(--crimson-light)]"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded bg-[var(--crimson)] px-7 py-3.5 text-sm font-semibold text-white transition-[background-color,transform] duration-200 hover:bg-[var(--crimson-light)] active:scale-[0.97]"
               >
                 Book a free call
                 <span aria-hidden="true">→</span>
               </a>
               <Link
                 href="/book"
-                className="inline-flex min-h-12 items-center justify-center rounded border border-white/25 px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:border-[var(--gold)] hover:text-[var(--gold)]"
+                className="inline-flex min-h-12 items-center justify-center rounded border border-white/25 px-7 py-3.5 text-sm font-semibold text-white transition-[color,border-color,transform] duration-200 active:scale-[0.97] hover:border-[var(--gold)] hover:text-[var(--gold)]"
               >
                 Get the $999 Assessment
               </Link>
             </div>
-            <p className="mt-5 text-sm text-white/50">
-              Or DM{" "}
-              <a
-                href="https://www.instagram.com/__dw3/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-white/70 underline decoration-[var(--crimson)] decoration-2 underline-offset-4 hover:text-[var(--gold)]"
-              >
-                @__dw3
-              </a>{" "}
-              on Instagram, or email StudioWest3@proton.me.
-            </p>
           </AnimateIn>
         </div>
       </div>

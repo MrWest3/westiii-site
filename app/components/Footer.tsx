@@ -20,7 +20,7 @@ export default function Footer() {
     useNewsletterSubscription();
 
   return (
-    <footer className="border-t border-white/10 bg-[var(--ink)] px-6 py-14 text-white">
+    <footer data-tone="ink" className="border-t border-white/10 bg-[var(--ink)] px-6 py-14 text-white">
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1fr_1.1fr]">
         <div>
           <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-[var(--gold)]">
@@ -36,7 +36,7 @@ export default function Footer() {
                 href={social.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-between gap-4 border-b border-white/10 py-2 text-sm transition-colors hover:border-[var(--crimson)]"
+                className="group flex items-center justify-between gap-4 min-h-12 border-b border-white/10 py-2 text-sm transition-colors hover:border-[var(--crimson)]"
               >
                 <span className="text-white/60 transition-colors group-hover:text-white">
                   {social.label}
@@ -98,7 +98,7 @@ export default function Footer() {
 
           <a
             href="mailto:StudioWest3@proton.me"
-            className="text-sm font-semibold text-white underline decoration-[var(--crimson)] decoration-2 underline-offset-4 transition-colors hover:text-[var(--gold)]"
+            className="inline-flex min-h-12 items-center text-sm font-semibold text-white underline decoration-[var(--crimson)] decoration-2 underline-offset-4 transition-colors hover:text-[var(--gold)]"
           >
             StudioWest3@proton.me
           </a>
@@ -113,7 +113,7 @@ export default function Footer() {
           <Link
             key={link.href}
             href={link.href}
-            className="text-sm text-white/55 transition-colors hover:text-[var(--gold)]"
+            className="inline-flex min-h-12 min-w-12 items-center text-sm text-white/55 transition-colors hover:text-[var(--gold)]"
           >
             {link.label}
           </Link>
