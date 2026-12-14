@@ -292,24 +292,8 @@ export default function LearnPage() {
               ))}
             </div>
 
-            <div className="mt-5 grid gap-5 lg:grid-cols-2">
+            <div className="mt-5">
               <AnimateIn>
-                <article className="flex h-full flex-col gap-3 rounded-2xl border border-[var(--crimson)] bg-white p-6 sm:p-8">
-                  <p className="text-xs font-semibold uppercase tracking-widest text-[var(--crimson)]">
-                    Until December 11
-                  </p>
-                  <h3 className="text-2xl font-black leading-tight text-[var(--ink)]">
-                    Your Custom GPTs stop working December 11.
-                  </h3>
-                  <p className="leading-relaxed text-[var(--ink-secondary)]">
-                    I&apos;ll move three of them to Claude or ChatGPT&apos;s new plugins before the cutoff.
-                  </p>
-                  <div className="mt-auto flex flex-col pt-2">
-                    <Price id="gpt" />
-                  </div>
-                </article>
-              </AnimateIn>
-              <AnimateIn delay={0.06}>
                 <article className="flex h-full flex-col gap-3 rounded-2xl bg-[var(--surface)] p-6 sm:p-8">
                   <p className="text-xs font-semibold uppercase tracking-widest text-[var(--crimson)]">
                     Safe from day one
