@@ -141,7 +141,7 @@ export default function BrandsPage() {
                       {item.count}
                     </p>
                     <p className="mt-2 text-sm text-[var(--muted)]">
-                      {item.platform} followers
+                      {item.platform} {item.unit}
                     </p>
                     <a
                       href={item.href}

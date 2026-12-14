@@ -104,7 +104,7 @@ export default function RootLayout({
         </div>
         <Footer />
         <TrackClicks />
-        {process.env.VERCEL === "1" && <Analytics />}
+        <Analytics />
       </body>
     </html>
   );

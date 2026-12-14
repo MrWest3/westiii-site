@@ -23,7 +23,7 @@ export default function BrandsStrip() {
               >
                 <p className="text-4xl font-black tabular-nums">{item.count}</p>
                 <p className="mt-1 text-xs font-medium uppercase tracking-wide text-[var(--muted)]">
-                  {item.platform} followers
+                  {item.platform} {item.unit}
                 </p>
               </div>
             ))}

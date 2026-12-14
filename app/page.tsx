@@ -14,7 +14,7 @@ const aiAssessmentSchema = {
   "@id": "https://westiii.com/#ai-assessment",
   name: "The $999 AI Assessment",
   description:
-    "A 90-minute session to find the step costing your business the most and build the first fix. $999. If you don't leave with a working fix and a number you agree with, you don't pay.",
+    "We get on a 60-minute call, I map how your business actually runs, and you get a written plan in 48 hours. I find you 5+ hours a week or you don't pay.",
   provider: {
     "@type": "LocalBusiness",
     "@id": "https://westiii.com/#business",
