@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Services | David West III",
     description: "Every engagement starts with the $999 AI Assessment. What I build after that is scoped on what it finds.",
-    url: "https://westiii.com/services",
+    url: "https://www.westiii.com/services",
     images: [{ url: "/og/services.jpg", width: 1200, height: 630 }],
   },
 };

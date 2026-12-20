@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
 import { visiblePosts } from "./hope/journal/lib";
 
-const BASE = "https://westiii.com";
+const BASE = "https://www.westiii.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${BASE}/`, changeFrequency: "weekly", priority: 1 },
+    { url: `${BASE}/speaking`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/learn`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/services`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/book`, changeFrequency: "monthly", priority: 0.9 },

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "The $999 AI Assessment | 5+ Hours or You Don't Pay",
     description: "A 60-minute call, a written plan in 48 hours, and a review call. I find 5+ hours a week, or you don't pay.",
-    url: "https://westiii.com/book",
+    url: "https://www.westiii.com/book",
     images: [{ url: "/og/services.jpg", width: 1200, height: 630 }],
   },
 };

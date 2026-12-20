@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/"],
     },
-    sitemap: "https://westiii.com/sitemap.xml",
+    sitemap: "https://www.westiii.com/sitemap.xml",
   };
 }

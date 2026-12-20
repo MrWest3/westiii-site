@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -9,11 +9,11 @@ import { freeCallUrl } from "../lib/links";
 
 const links = [
   { label: "Work", href: "/builds" },
+  { label: "Speaking", href: "/speaking" },
   { label: "For brands", href: "/brands" },
   { label: "Learn", href: "/learn" },
   { label: "Services", href: "/services" },
-  { label: "Real Estate", href: "/real-estate" },
-  { label: "Hope", href: "/hope" },
+  { label: "Books & essays", href: "/hope" },
 ];
 
 const callButton =
@@ -23,6 +23,18 @@ export default function Nav() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (!menuOpen) return;
+    function closeOnEscape(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        menuButton.current?.focus();
+      }
+    }
+    document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
+  }, [menuOpen]);
   const isHome = pathname === "/";
   const useSolidNav = !isHome || scrolled || menuOpen;
   // Names the page in Calendly, so a booked call says where it came from.
@@ -59,10 +71,10 @@ export default function Nav() {
             : "border-transparent bg-transparent"
         }`}
       >
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-6">
+        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-1 px-3 sm:px-6">
           <Link
             href="/"
-            aria-label="Home"
+            aria-label="Home" onClick={() => setMenuOpen(false)}
             className="inline-flex min-h-12 shrink-0 items-center"
           >
             <Image
@@ -70,10 +82,10 @@ export default function Nav() {
               alt="West III"
               width={80}
               height={80}
-              className={`object-contain transition-[filter] duration-300 ${
+              className={`h-16 w-16 object-contain transition-[filter] sm:w-20 duration-300 ${
                 useSolidNav ? "" : "brightness-0 invert"
               }`}
-              priority
+              preload
             />
           </Link>
 
@@ -122,6 +134,7 @@ export default function Nav() {
               type="button"
               className="flex h-12 w-12 flex-col items-center justify-center gap-1.5"
               onClick={() => setMenuOpen((open) => !open)}
+              ref={menuButton}
               aria-label="Toggle menu"
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation"
@@ -141,7 +154,7 @@ export default function Nav() {
         {menuOpen && (
           <nav
             id="mobile-navigation"
-            className="flex flex-col border-b border-[var(--border)] bg-white px-6 pb-4 lg:hidden"
+            className="flex max-h-[calc(100dvh-4rem)] flex-col overflow-y-auto border-b border-[var(--border)] bg-white px-6 pb-4 lg:hidden"
             aria-label="Mobile"
           >
             {links.map((link) => (
@@ -152,7 +165,7 @@ export default function Nav() {
                   pathname.startsWith(link.href) ? "page" : undefined
                 }
                 onClick={() => setMenuOpen(false)}
-                className="flex min-h-12 items-center text-base font-medium text-[var(--ink-secondary)] hover:text-[var(--crimson)]"
+                className="flex min-h-12 shrink-0 items-center text-base font-medium text-[var(--ink-secondary)] hover:text-[var(--crimson)]"
               >
                 {link.label}
               </Link>

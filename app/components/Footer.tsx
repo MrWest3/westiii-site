@@ -5,6 +5,7 @@ import { socials } from "../lib/links";
 import { useNewsletterSubscription } from "./useNewsletterSubscription";
 
 const siteLinks = [
+  { label: "Speaking", href: "/speaking" },
   { label: "Learn", href: "/learn" },
   { label: "Services", href: "/services" },
   { label: "The $999 Assessment", href: "/book" },
@@ -57,8 +58,7 @@ export default function Footer() {
             Get a note when I publish.
           </h2>
           <p className="mb-5 max-w-xl text-sm leading-relaxed text-white/60">
-            AI, tech, what I&apos;m building, and ideas that future-proof your mind. Things move fast and
-            it&apos;s hard to keep up. I&apos;ll send you what&apos;s worth knowing.
+            Notes on what I’m building, what went wrong and the books and films that gave me the idea.
           </p>
 
           {status === "success" ? (
@@ -71,7 +71,7 @@ export default function Footer() {
                 Email address
               </label>
               <input
-                id="footer-email"
+                id="footer-email" name="email" spellCheck={false}
                 type="email"
                 required
                 value={email}

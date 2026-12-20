@@ -251,7 +251,7 @@ export default function BrandInquiry() {
               required
               value={about}
               onChange={(e) => setAbout(e.target.value)}
-              placeholder="A line on the product, a line on the customer, and what you want people to do after watching."
+              placeholder="Product, audience, fee, launch date and usage rights. If you represent a brand, include your role and the brand contact."
               rows={4}
               className={`${inputClass} min-h-32 resize-none`}
             />

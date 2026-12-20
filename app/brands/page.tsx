@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     "Cinematic AI video and AI teaching from David West III in Atlanta. Audience numbers checked December 14, 2026, work samples and brand rates.",
   alternates: { canonical: "/brands" },
   openGraph: {
-    title: "Your AI tool, shown doing a real job.",
+    title: "Show me what I can make with it.",
     description:
       "David West III makes cinematic AI video and teaches AI to people who are new to it. See the work and ask about a brand partnership.",
-    url: "https://westiii.com/brands",
-    images: [{ url: "/og/home.jpg", width: 1200, height: 630 }],
+    url: "https://www.westiii.com/brands",
+    images: [{ url: "/og/west.jpg", width: 1200, height: 630 }],
   },
 };
 
@@ -91,11 +91,10 @@ export default function BrandsPage() {
             <AnimateIn>
               <p className={eyebrow}>For brands</p>
               <h1 className="max-w-2xl text-balance text-5xl font-black leading-tight tracking-tight sm:text-6xl">
-                Your AI tool, shown doing a real job.
+                Show me what I can make with it.
               </h1>
               <p className={lede}>
-                I&apos;m David West III. I make cinematic AI video myself and I
-                teach AI to people who are new to it.
+                I’m David West III. I make films and teach people how to use AI. I try a product myself before I recommend it. If you need a video for your own channels, we can do that separately.
               </p>
               <a
                 href="#brand-form"
@@ -169,18 +168,34 @@ export default function BrandsPage() {
           <div className="mx-auto max-w-6xl">
             <AnimateIn>
               <p className={eyebrow}>Work samples</p>
-              <h2 className={h2}>Meet the West Robot.</h2>
+              <h2 className={h2}>What my work looks like.</h2>
               <p className={lede}>
-                My crowned robot, made for my own site. Tap a film to play it.
-                These clips have no audio.
+                Start with the stories I tell on my page. Below them are three silent character studies I made for this site.
               </p>
             </AnimateIn>
-            <div className="mt-12 grid gap-8 md:grid-cols-2">
+            <div className="mt-10 grid gap-6 md:grid-cols-2">
+              {[
+                { src: "memory", reel: "DYlDebuhdka", title: "A childhood memory, animated", label: "Music and storytelling" },
+                { src: "voice", reel: "DaT4ic2RVM7", title: "What would you post about?", label: "On camera" },
+              ].map(({ src, reel, title, label }) => (
+                <a key={src} href={`https://www.instagram.com/reel/${reel}/`} className="group flex items-center gap-5 rounded-2xl border border-[var(--border)] p-4 transition-colors hover:border-[var(--crimson)]">
+                  <span className="relative aspect-[4/5] w-1/3 max-w-40 shrink-0 overflow-hidden rounded-xl">
+                    <Image src={`/hero/${src}.webp`} alt="" fill sizes="160px" className="object-cover" />
+                  </span>
+                  <span>
+                    <span className="west-label">{label}</span>
+                    <span className="mt-2 block text-xl font-black leading-tight">{title}</span>
+                    <span className="mt-3 block text-sm font-bold text-[var(--crimson)] group-hover:underline">Watch on Instagram <span aria-hidden="true">↗</span></span>
+                  </span>
+                </a>
+              ))}
+            </div>
+            <div className="mt-12 grid gap-8 md:grid-cols-3">
               {samples.map((sample, index) => (
                 <AnimateIn
                   key={sample.title}
                   delay={index * 0.08}
-                  className={index === 0 ? "md:col-span-2" : ""}
+                  className="h-full"
                 >
                   <figure>
                     <TapPlayer {...sample} />
@@ -274,8 +289,7 @@ export default function BrandsPage() {
             </div>
             <div className="max-w-xl space-y-5 text-lg leading-relaxed text-[var(--ink-secondary)]">
               <p>
-                AI and software come first. Tech and creator tools also fit,
-                with room for lifestyle and art.
+                I’m interested in tools I’d use on my own time, from creative software and cameras to training gear and travel tech. For a post on my page, I need time to use the product and the freedom to say what I think.
               </p>
               <p>
                 I pass on security, identity and VPN vendors.
@@ -293,8 +307,7 @@ export default function BrandsPage() {
               <p className={eyebrow}>Brand inquiry</p>
               <h2 className={h2}>Send me the brief.</h2>
               <p className={lede}>
-                Tell me what your product does and who buys it. I read every
-                inquiry and reply within one business day.
+                Include the product, your role, budget, timeline and where the video will run. If you’re working through an agency, please include a contact at the brand.
               </p>
             </AnimateIn>
             <AnimateIn delay={0.08}>

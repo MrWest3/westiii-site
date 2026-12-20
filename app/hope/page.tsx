@@ -20,15 +20,15 @@ import {
 } from "./content";
 
 export const metadata: Metadata = {
-  title: { absolute: "The Blueprint to a Desirable Future | David West III" },
+  title: { absolute: "Hope | Books and essays | David West III" },
   description:
     "The podcasts, books, people, and ideas that let me picture a good future with AI. Updated as I find them.",
   alternates: { canonical: "/hope" },
   openGraph: {
-    title: "The Blueprint to a Desirable Future",
+    title: "Hope | Books and essays",
     description:
       "The podcasts, books, people, and ideas that let me picture a good future with AI.",
-    url: "https://westiii.com/hope",
+    url: "https://www.westiii.com/hope",
     images: [{ url: "/og/hope.jpg", width: 1200, height: 630 }],
   },
 };
@@ -65,7 +65,7 @@ export default async function HopePage() {
   return (
     <main className="overflow-hidden bg-white">
       {/* hero */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#1b0d08] via-[#3b1a0e] to-[#8a4a1f] px-6 py-14 text-white sm:py-16 md:py-24">
+      <section className="relative overflow-hidden bg-[var(--ink)] px-6 py-14 text-white sm:py-16 md:py-24">
         <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-12">
           <div>
             <AnimateIn>
@@ -75,15 +75,12 @@ export default async function HopePage() {
             </AnimateIn>
             <AnimateIn delay={0.08}>
               <h1 className="max-w-3xl text-5xl font-black leading-[0.95] tracking-tight sm:text-6xl md:text-7xl">
-                The blueprint to a{" "}
-                <span className="text-[var(--gold)]">desirable future.</span>
+                What shapes my view of the future.
               </h1>
             </AnimateIn>
             <AnimateIn delay={0.14}>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/80 md:mt-6 md:text-xl">
-                The future you can picture is the only one you can build. This is the feed that
-                lets me picture a good one: podcasts, books, people, ideas, and a journal on
-                where AI is taking us.
+                I call this collection Hope. These are the books, conversations and essays I come back to when I’m trying to picture a future worth building.
               </p>
             </AnimateIn>
             <AnimateIn delay={0.2}>

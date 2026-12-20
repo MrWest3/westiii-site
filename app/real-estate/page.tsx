@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "What AI can do with one listing",
     description:
       "A walkthrough film, a reel, staged rooms, and twilight shots, all from listing photos. See what I build for real estate.",
-    url: "https://westiii.com/real-estate",
+    url: "https://www.westiii.com/real-estate",
     images: [{ url: "/og/real-estate.jpg", width: 1200, height: 630 }],
   },
 };

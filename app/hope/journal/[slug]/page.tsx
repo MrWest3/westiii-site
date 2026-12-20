@@ -29,7 +29,7 @@ export async function generateMetadata({
       type: "article",
       title: post.title,
       description: post.dek,
-      url: `https://westiii.com/hope/journal/${post.slug}`,
+      url: `https://www.westiii.com/hope/journal/${post.slug}`,
       images: [{ url: post.image }],
     },
     robots: post.status === "draft" ? { index: false, follow: false } : undefined,

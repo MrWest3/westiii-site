@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AI Digital Photoshoots and Creative Production | David West",
     description: "Send garment cutouts, get a finished campaign. No studio, no model, no shoot day.",
-    url: "https://westiii.com/creative",
+    url: "https://www.westiii.com/creative",
     images: [{ url: "/og/home.jpg", width: 1200, height: 630 }],
   },
 };

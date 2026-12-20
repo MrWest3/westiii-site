@@ -92,3 +92,24 @@ body {
   html { scroll-behavior: auto; }
   [data-reveal] { transform: none !important; }
 }
+
+@layer components {
+  .west-button {
+    @apply inline-flex min-h-12 items-center justify-center gap-3 rounded bg-[var(--crimson)] px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[var(--crimson-light)] active:scale-[0.97];
+  }
+  .west-link {
+    @apply inline-flex min-h-12 items-center gap-2 text-sm font-bold text-[var(--crimson)] transition-colors duration-200 hover:text-[var(--crimson-light)] active:underline;
+  }
+  .west-heading {
+    @apply max-w-3xl text-balance text-4xl font-black leading-tight tracking-tight md:text-5xl;
+  }
+  .west-label {
+    @apply text-xs font-semibold uppercase tracking-widest text-[var(--crimson)];
+  }
+}
+:where(main a, main button, main input, main select, main textarea, main summary) {
+  scroll-margin-top: 5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; }
+}

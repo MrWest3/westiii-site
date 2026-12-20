@@ -10,12 +10,12 @@ import { COMMUNITY_URL, freeCallUrl } from "../lib/links";
 export const metadata: Metadata = {
   title: "Learn AI",
   description:
-    "AI training for teams and a community for business owners, taught by David West III. In September he taught 100+ business owners to build with AI.",
+    "AI training for teams and a community for business owners, taught by David West III. In September 2026 he taught 100+ business owners to build with AI.",
   alternates: { canonical: "/learn" },
   openGraph: {
     title: "I teach AI to people who say they're not computer people",
     description: "Team labs, rollouts and talks. Tell David what you want AI to fix.",
-    url: "https://westiii.com/learn",
+    url: "https://www.westiii.com/learn",
     images: [{ url: "/og/coaching.jpg", width: 1200, height: 630 }],
   },
 };
@@ -68,7 +68,7 @@ const teamCards: Card[] = [
     body: "Chambers, associations and sales meetings. One useful workflow, built live in front of the room.",
     image: "/robot/podium.webp",
     alt: "The West Robot speaking at a podium in front of a screen",
-    note: "Ask about dates",
+    link: { label: "See talks and workshops", href: "/speaking" },
   },
 ];
 
@@ -191,7 +191,7 @@ export default function LearnPage() {
               </AnimateIn>
               <AnimateIn delay={0.14}>
                 <p className="mt-6 max-w-xl text-lg leading-relaxed text-[var(--ink-secondary)]">
-                  In September I taught 100+ business owners to build with AI. Most of them were non-technical and
+                  In September 2026 I taught 100+ business owners to build with AI. Most of them were non-technical and
                   had never done more with AI than chat with ChatGPT. I bring that class to teams.
                 </p>
               </AnimateIn>

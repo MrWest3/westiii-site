@@ -13,48 +13,45 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://westiii.com"),
+  metadataBase: new URL("https://www.westiii.com"),
   title: {
-    default: "David West III | I make AI easy.",
+    default: "David West III | AI agent security, films and workshops",
     template: "%s | David West III",
   },
   description:
-    "I'm David West III in Atlanta. I make cinematic AI video and teach AI to regular people and business owners, on camera and in live classes.",
+    "I’m David West III, an Atlanta solutions engineer, filmmaker and teacher exploring human potential in the age of AI. Try a workshop exercise or explore my work.",
   // No canonical here on purpose. Metadata merges shallowly, so a root
   // canonical of "/" told search engines every page without its own was a
   // copy of the homepage. Each page sets its own.
   openGraph: {
-    title: "David West III | I make AI easy.",
+    title: "David West III | AI agent security, films and workshops",
     description:
-      "I'm David West III in Atlanta. I make cinematic AI video and teach AI to regular people and business owners, on camera and in live classes.",
-    url: "https://westiii.com",
+      "I’m David West III, an Atlanta solutions engineer, filmmaker and teacher exploring human potential in the age of AI. Try a workshop exercise or explore my work.",
+    url: "https://www.westiii.com",
     siteName: "David West III",
     type: "website",
     locale: "en_US",
-    images: [{ url: "/og/home.jpg", width: 1200, height: 630 }],
+    images: [{ url: "/og/west.jpg", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "David West III | I make AI easy.",
-    description:
-      "I'm David West III in Atlanta. I make cinematic AI video and teach AI to regular people and business owners, on camera and in live classes.",
     creator: "@___DW3",
-    images: ["/og/home.jpg"],
   },
 };
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://westiii.com/#business",
+  "@id": "https://www.westiii.com/#business",
   name: "Studio West Creatives",
   alternateName: "David West",
   description: "AI consultant serving small business owners in Atlanta.",
-  url: "https://westiii.com",
+  url: "https://www.westiii.com",
   email: "StudioWest3@proton.me",
   founder: {
     "@type": "Person",
-    name: "David A. West III",
+    "@id": "https://www.westiii.com/#david",
+    name: "David West III",
   },
   address: {
     "@type": "PostalAddress",
@@ -104,7 +101,7 @@ export default function RootLayout({
         </div>
         <Footer />
         <TrackClicks />
-        <Analytics />
+        {process.env.VERCEL === "1" && <Analytics />}
       </body>
     </html>
   );

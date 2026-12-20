@@ -15,14 +15,14 @@ const securityHeaders = [
   },
 ];
 
-// December 2026: the site is nine public pages. Everything below points an
+// December 2026: the site is ten public pages. Everything below points an
 // old address at the page that replaced it, so links in bios, DMs and QR codes
 // keep working. Temporary (307) while the cut is reviewed; make them permanent
 // once it has held for a month.
 const retiredRoutes = [
   { source: "/coaching", destination: "/learn#coaching" },
   { source: "/workshops", destination: "/learn" },
-  { source: "/speaking", destination: "/learn#talks" },
+  { source: "/work", destination: "/builds" },
   { source: "/ai-employees", destination: "/services" },
   { source: "/practice-os", destination: "/services" },
   { source: "/atlanta", destination: "/" },

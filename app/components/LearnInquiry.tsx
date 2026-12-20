@@ -50,7 +50,7 @@ function buildFallbackMailto(fields: Record<string, string>) {
     `Org: ${fields.org || "not given"}`,
     `Team size: ${fields.size || "not given"}`,
     "",
-    "The #1 thing I want AI to fix:",
+    fields.interest === "talk" ? "Event details" : "The #1 thing I want AI to fix:",
     fields.fix,
   ].join("\n");
 
@@ -72,10 +72,10 @@ const SUCCESS_COPY: Record<Interest, string> = {
   other: "I'll reply within one business day.",
 };
 
-export default function LearnInquiry() {
+export default function LearnInquiry({ initialInterest = "team" }: { initialInterest?: Interest }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
-  const [interest, setInterest] = useState<Interest>("team");
+  const [interest, setInterest] = useState<Interest>(initialInterest);
   const [org, setOrg] = useState("");
   const [size, setSize] = useState("");
   const [fix, setFix] = useState("");
@@ -98,7 +98,7 @@ export default function LearnInquiry() {
       const res = await fetch("/api/inquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, interest, org, size, fix, ref: readRef() }),
+        body: JSON.stringify({ name, email, interest, org, size, fix, ref: readRef() || (initialInterest === "talk" ? "speaking" : "") }),
       });
       if (res.ok) track("inquiry_sent", { interest });
       setStatus(res.ok ? "success" : "error");
@@ -153,7 +153,7 @@ export default function LearnInquiry() {
               What you want
             </label>
             <select
-              id="learn-interest"
+              id="learn-interest" name="interest"
               value={interest}
               onChange={(e) => setInterest(e.target.value as Interest)}
               className={inputClass}
@@ -172,7 +172,7 @@ export default function LearnInquiry() {
                 Your name
               </label>
               <input
-                id="learn-name"
+                id="learn-name" name="name" maxLength={120}
                 type="text"
                 required
                 autoComplete="name"
@@ -187,7 +187,7 @@ export default function LearnInquiry() {
                 Your email
               </label>
               <input
-                id="learn-email"
+                id="learn-email" name="email" spellCheck={false}
                 type="email"
                 required
                 autoComplete="email"
@@ -205,7 +205,7 @@ export default function LearnInquiry() {
                 {isTeam ? "Company or group" : "Your business (optional)"}
               </label>
               <input
-                id="learn-org"
+                id="learn-org" name="org" maxLength={200}
                 type="text"
                 autoComplete="organization"
                 value={org}
@@ -219,7 +219,7 @@ export default function LearnInquiry() {
                 {isTeam ? "How many people" : "Team size (optional)"}
               </label>
               <select
-                id="learn-size"
+                id="learn-size" name="size"
                 value={size}
                 onChange={(e) => setSize(e.target.value)}
                 className={inputClass}
@@ -235,14 +235,14 @@ export default function LearnInquiry() {
 
           <div>
             <label htmlFor="learn-fix" className={labelClass}>
-              What&apos;s the #1 thing you want AI to fix?
+              {interest === "talk" ? "Event date, audience and topic" : "What’s the #1 thing you want AI to fix?"}
             </label>
             <textarea
-              id="learn-fix"
+              id="learn-fix" name="fix" maxLength={2000}
               required
               value={fix}
               onChange={(e) => setFix(e.target.value)}
-              placeholder="The task that eats your week, the question your staff keeps asking, the thing you keep putting off."
+              placeholder={interest === "talk" ? "When and where? Who’s coming? What should they leave knowing?" : "The task that eats your week or the question your staff keeps asking…"}
               rows={4}
               className={`${inputClass} min-h-32 resize-none`}
             />
