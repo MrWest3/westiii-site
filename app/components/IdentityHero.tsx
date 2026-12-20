@@ -14,17 +14,17 @@ export default function IdentityHero() {
             David <br className="hidden md:block" />West&nbsp;III.
           </h1>
           <p className="mt-6 max-w-sm text-balance text-2xl font-bold leading-tight tracking-tight sm:text-3xl">
-            Exploring human potential in the age of AI.
+            I build AI agents and teach teams to use them safely.
           </p>
           <p className="mt-4 max-w-md text-base leading-relaxed text-white/75 lg:text-lg">
-            I work on AI agent security, make short films and teach teams how to use AI.
+            I’m a cybersecurity solutions engineer, consultant and filmmaker. I help businesses automate follow-up, reporting and the work in between.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row md:flex-wrap">
-            <a href="#work" className="west-button">
-              See my work <span aria-hidden="true">↓</span>
+            <a href="#work-with-me" className="west-button">
+              Work with me <span aria-hidden="true">↓</span>
             </a>
-            <Link href="/speaking" className="inline-flex min-h-12 items-center justify-center rounded border border-white/30 px-6 text-sm font-semibold transition-colors duration-200 hover:border-[var(--gold)] hover:text-[var(--gold)] active:scale-[0.97]">
-              Invite me to speak
+            <Link href="#work" className="inline-flex min-h-12 items-center justify-center rounded border border-white/30 px-6 text-sm font-semibold transition-colors duration-200 hover:border-[var(--gold)] hover:text-[var(--gold)] active:scale-[0.97]">
+              Explore my work
             </Link>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import WorkWithMe from "./components/WorkWithMe";
 import IdentityHero from "./components/IdentityHero";
 import SelectedWork from "./components/SelectedWork";
 import Workshop from "./components/Workshop";
@@ -55,6 +56,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify([person, aiAssessmentSchema]) }}
       />
       <IdentityHero />
+      <WorkWithMe />
       <SelectedWork />
       <Workshop />
       <About />

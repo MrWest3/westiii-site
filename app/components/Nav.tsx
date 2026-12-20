@@ -8,11 +8,11 @@ import { usePathname } from "next/navigation";
 import { freeCallUrl } from "../lib/links";
 
 const links = [
-  { label: "Work", href: "/builds" },
+  { label: "Portfolio", href: "/builds" },
   { label: "Speaking", href: "/speaking" },
   { label: "For brands", href: "/brands" },
   { label: "Learn", href: "/learn" },
-  { label: "Services", href: "/services" },
+  { label: "Work with me", href: "/#work-with-me" },
   { label: "Books & essays", href: "/hope" },
 ];
 

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import AnimateIn from "../components/AnimateIn";
+import { freeCallUrl } from "../lib/links";
 import CostOfInaction from "../components/CostOfInaction";
 
 export const metadata: Metadata = {
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Services | David West III",
-    description: "Every engagement starts with the $999 AI Assessment. What I build after that is scoped on what it finds.",
+    description: "Start with a free fit call. The $999 AI Assessment maps your workflow before a custom build.",
     url: "https://www.westiii.com/services",
     images: [{ url: "/og/services.jpg", width: 1200, height: 630 }],
   },
@@ -58,7 +59,7 @@ const offers: Offer[] = [
     price: "Scoped after the assessment",
     who: "Businesses losing work because nobody gets to the phone, the inbox, or the web form fast enough.",
     included: [
-      "Answers new inquiries in seconds, day or night. The average business takes 42 hours to answer a new lead, and Harvard Business Review found that answering inside an hour makes you 7 times more likely to qualify it.",
+      "Sorts new inquiries by what the customer needs and prepares a reply from your approved information",
       "Asks the questions you would ask, in the way you would ask them",
       "Books the ones worth booking straight onto your calendar",
       "Hands you anything it should not answer on its own",
@@ -77,7 +78,7 @@ const offers: Offer[] = [
     price: "Scoped after the assessment",
     who: "Businesses with leads going cold in an inbox because nobody has time to chase them.",
     included: [
-      "Every new lead gets worked until they answer or tell you no",
+      "Follow-up drafts respect your contact permissions, attempt limits and opt-outs",
       "Text and email, written in your voice",
       "Old leads reopened and worked again",
       "You see who replied and who is worth a call",
@@ -91,7 +92,7 @@ const offers: Offer[] = [
   },
   {
     number: "04",
-    name: "Custom AI Employees",
+    name: "Custom AI agents & teams",
     price: "Scoped after the assessment",
     who: "Owners ready to take one whole job off their plate and see it work before going bigger.",
     included: [
@@ -148,7 +149,7 @@ const prescriptions = [
 export default function ServicesPage() {
   return (
     <main className="overflow-hidden bg-white">
-      <section className="border-b border-[var(--border)] px-6 py-14 md:py-20">
+      <section id="implementation" className="scroll-mt-16 border-b border-[var(--border)] px-6 py-14 md:py-20">
         <div className="mx-auto max-w-6xl">
           <AnimateIn>
             <p className="mb-4 text-xs font-semibold uppercase tracking-widest text-[var(--crimson)]">
@@ -157,19 +158,24 @@ export default function ServicesPage() {
           </AnimateIn>
           <AnimateIn delay={0.08}>
             <h1 className="max-w-4xl text-5xl font-black leading-[0.95] tracking-tight text-[var(--ink)] sm:text-6xl md:text-7xl">
-              Find the hours. <span className="text-[var(--crimson)]">Then build the fix.</span>
+              From one repetitive task to a team of AI agents.
             </h1>
           </AnimateIn>
           <AnimateIn delay={0.14}>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--ink-secondary)] sm:text-xl">
-              Every engagement starts the same way, with the $999 assessment. It tells us where your hours are going and what is worth building. What comes after depends on what we find, so I scope and price that once I know what it is instead of guessing at it now.
+              On a free 15-minute call, we’ll talk through one bottleneck. For implementation projects, the $999 assessment comes next. You’ll get a written plan within 48 hours. We’ll agree on a separate quote before I build anything.
             </p>
           </AnimateIn>
           <AnimateIn delay={0.2}>
             <p className="mt-7 border-l-2 border-[var(--crimson)] pl-5 text-base font-semibold text-[var(--ink)] sm:text-lg">
-              Assessment first. I only build what the assessment proves you need.
+              Each agent has a defined job, limited access and a person responsible for reviewing its work.
             </p>
           </AnimateIn>
+          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2">
+            <a className="west-button" href={freeCallUrl("services-intro")} target="_blank" rel="noopener noreferrer">Book a free 15-minute call</a>
+            <Link href="/#work-with-me" className="west-link">See industry examples →</Link>
+            <Link href="/learn#teams" className="west-link">Training and coaching →</Link>
+          </div>
         </div>
       </section>
 

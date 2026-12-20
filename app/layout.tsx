@@ -15,18 +15,18 @@ const geist = Geist({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.westiii.com"),
   title: {
-    default: "David West III | AI agent security, films and workshops",
+    default: "David West III | AI consulting, cybersecurity and team training",
     template: "%s | David West III",
   },
   description:
-    "I’m David West III, an Atlanta solutions engineer, filmmaker and teacher exploring human potential in the age of AI. Try a workshop exercise or explore my work.",
+    "I build AI agents, review access and teach teams to automate everyday work. Explore examples for accounting, childcare and real estate or book a free 15-minute call.",
   // No canonical here on purpose. Metadata merges shallowly, so a root
   // canonical of "/" told search engines every page without its own was a
   // copy of the homepage. Each page sets its own.
   openGraph: {
-    title: "David West III | AI agent security, films and workshops",
+    title: "David West III | AI consulting, cybersecurity and team training",
     description:
-      "I’m David West III, an Atlanta solutions engineer, filmmaker and teacher exploring human potential in the age of AI. Try a workshop exercise or explore my work.",
+      "I build AI agents, review access and teach teams to automate everyday work. Explore examples for accounting, childcare and real estate or book a free 15-minute call.",
     url: "https://www.westiii.com",
     siteName: "David West III",
     type: "website",
@@ -100,7 +100,7 @@ export default function RootLayout({
           {children}
         </div>
         <Footer />
-        <TrackClicks />
+        {process.env.NEXT_PUBLIC_PRIVATE_PREVIEW !== "1" && <TrackClicks />}
         {process.env.VERCEL === "1" && <Analytics />}
       </body>
     </html>
