@@ -17,7 +17,7 @@ export default function IdentityHero() {
             I build AI agents and teach teams to use them safely.
           </p>
           <p className="mt-4 max-w-md text-base leading-relaxed text-white/75 lg:text-lg">
-            I’m a cybersecurity solutions engineer, consultant and filmmaker. I help businesses automate follow-up, reporting and the work in between.
+            I’m a cybersecurity solutions engineer, consultant and generative AI specialist. I help businesses automate follow-up, reporting and the work in between.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:flex-row md:flex-wrap">
             <a href="#work-with-me" className="west-button">
